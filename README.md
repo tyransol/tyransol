@@ -72,7 +72,7 @@ langs:    JavaScript · TypeScript · Astro · Svelte
 
 <br />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=tyransol&bg_color=0d1117&color=38bdf8&line=a855f7&point=ffffff&area=true&hide_border=true&custom_title=%E8%BF%91%E6%9C%9F%E6%8F%90%E4%BA%A4%E6%B4%BB%E8%B7%83%E5%BA%A6" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tyransol&theme=github_dark" />
 
 </div>
 
