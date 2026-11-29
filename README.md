@@ -1,6 +1,16 @@
-<div align="center">
+﻿```text
+##############################################################################
+# ######## ##    ## ########     ###    ##    ##  ######   #######  ##         #
+#    ##     ##  ##  ##     ##   ## ##   ###   ## ##    ## ##     ## ##         #
+#    ##      ####   ##     ##  ##   ##  ####  ## ##       ##     ## ##         #
+#    ##       ##    ########  ##     ## ## ## ##  ######  ##     ## ##         #
+#    ##       ##    ##   ##   ######### ##  ####       ## ##     ## ##         #
+#    ##       ##    ##    ##  ##     ## ##   ### ##    ## ##     ## ##         #
+#    ##       ##    ##     ## ##     ## ##    ##  ######   #######  ########   #
+##############################################################################
+```
 
-<img src="https://raw.githubusercontent.com/tyransol/tyransol/main/assets/banner.svg" width="560" alt="TyranSol" />
+<div align="center">
 
 <i>I'm TyranSol, an engineer who enjoys building reliable backend systems and automating everything that shouldn't be done by hand. I gravitate towards distributed systems and clean infrastructure.</i>
 
