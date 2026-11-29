@@ -12,11 +12,20 @@
   <img src="https://github.com/tyransol.png" height="60" alt="tyransol" /> Meet the 边缘鲸 🐋 <img src="https://github.com/tyransol.png" height="60" alt="tyransol" />
 </h6>
 
-<p> 能放到边缘的逻辑，就不放在一台要续费的机器上：<b>Telegram 机器人</b>、无服务器文件管线、一小堆没人盯着也不会挂的脚本。 </p>
+<p> 胸前的红领巾更鲜艳了！你好，很高兴认识你 👋 我叫 <b>TyranSol</b> —— 一名永远 18 岁的红领巾、独立开发者。 </p>
 
-<p> 没有 VPS，没有 systemd，没有凌晨三点爬起来重启的进程 —— 只有 Worker、D1，和一条 <code>wrangler deploy</code>。 </p>
+<p> 追求源于好奇心：<b>学习 · 折腾 · 探索 · 分享 · 创造</b>。白天写代码，晚上把喜欢的轻小说一本一本地录进<a href="https://blog.551920.xyz">自己的站</a>里。 </p>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&pause=1400&color=38BDF8&center=true&vCenter=true&width=780&height=44&lines=%E6%8A%8A%E8%83%BD%E5%8A%9B%E6%94%BE%E5%88%B0%E8%BE%B9%E7%BC%98%EF%BC%8C%E8%AE%A9%E9%83%A8%E7%BD%B2%E5%8F%AA%E5%89%A9%E4%B8%80%E6%AD%A5;Cloudflare+Workers+%2B+D1+%2B+Turnstile;Telegram+%E5%8F%8C%E5%90%91%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%B8%8E%E7%BE%A4%E7%AE%A1%E7%90%86" alt="typing" />
+
+<p>
+  <img src="https://img.shields.io/badge/%F0%9F%92%BB-%E4%BB%80%E4%B9%88%E9%83%BD%E6%87%82%E4%B8%80%E7%82%B9-6366f1?style=flat-square" />
+  <img src="https://img.shields.io/badge/%F0%9F%94%8D-%E6%96%B0%E4%BA%BAUP%E4%B8%BB%E5%96%9C%E6%AC%A2%E5%88%86%E4%BA%AB-a855f7?style=flat-square" />
+  <img src="https://img.shields.io/badge/%F0%9F%94%A7-%E4%BB%80%E4%B9%88%E9%83%BD%E6%87%82%E4%BD%86%E6%87%82%E5%BE%97%E4%B8%8D%E5%A4%9A-38bdf8?style=flat-square" />
+  <img src="https://img.shields.io/badge/%F0%9F%8E%A8-%E8%AE%BE%E8%AE%A1%E5%89%AA%E8%BE%91GET%E4%B8%AD-f38020?style=flat-square" />
+  <img src="https://img.shields.io/badge/%F0%9F%96%A5%EF%B8%8F-%E8%BD%AF%E7%A1%AC%E4%BB%B6%E6%A0%B7%E6%A0%B7%E4%BC%9A%E4%B8%80%E7%82%B9-22c55e?style=flat-square" />
+  <img src="https://img.shields.io/badge/%F0%9F%92%A2-%E8%A2%AB%E5%B0%8F%E7%99%BD%E7%A3%A8%E5%B7%B2%E7%8E%89%E7%8E%89-ef4444?style=flat-square" />
+</p>
 
 </div>
 
@@ -32,43 +41,54 @@
 
 <p>更细的部署笔记写在每个仓库自己的 README 里，不在这里堆。</p>
 
-<div align="justify">
+<h2>🐋 关于我</h2>
 
-<a href="https://github.com/tyransol"><img src="https://img.shields.io/badge/GitHub-tyransol-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/tyransol?tab=repositories"><img src="https://img.shields.io/badge/Repositories-ALL-6366f1?style=for-the-badge&logo=github&logoColor=white" /></a>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://img.shields.io/badge/EDGE-NATIVE-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
-&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://komarev.com/ghpvc/?username=tyransol&label=PROFILE+VIEWS&color=6366f1&style=for-the-badge" />
-&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://img.shields.io/badge/License-MIT-3da639?style=for-the-badge&logo=opensourceinitiative&logoColor=white" />
+<div align="center">
 
-</div>
+<p> 住上海浦东，生于 2002，职业是「数字人」—— 说得具体点，是个爱看轻小说、爱折腾博客的独立开发者。 </p>
 
-<p></p>
-
-## 🐋 关于我
+<p> 技术这边常年折腾两件事：一是 <b>Hexo + 安知鱼主题</b>（<a href="https://blog.551920.xyz">主站</a>），二是 <b>Astro + Svelte 的 Shirone 主题</b>（<a href="https://github.com/tyransol/shirone-theme">姊妹站</a>）。两套写法完全不一样，互相抄不了，只能各学一遍。 </p>
 
 <table>
   <tr>
-    <td align="center" width="110"><img src="https://github.com/tyransol.png" width="64" height="64" /><br/>tyransol</td>
-    <td align="left">
-      Cloudflare 边缘网络上的一套小工具集：<b>Telegram 机器人</b>、<b>无服务器存储</b>、<b>内容转换脚本</b>。<br/>
-      相信「少一层服务器，就少一处会挂的地方」，也相信配置应该写在 Dashboard 里、密钥应该永远不进仓库。
-    </td>
+    <td align="right"><b>性格</b></td><td align="left">INFP-T · 提倡者</td>
+    <td align="right"><b>座右铭</b></td><td align="left">细节决定成败 · 败败败败</td>
+  </tr>
+  <tr>
+    <td align="right"><b>特长</b></td><td align="left">脑回路新奇的咸鱼 · 二次元指数 MAX</td>
+    <td align="right"><b>爱好游戏</b></td><td align="left">鸣潮 · 菲比啾比</td>
+  </tr>
+  <tr>
+    <td align="right"><b>关注偏好</b></td><td align="left">数码科技 · 电子宠物 · 轻小说</td>
+    <td align="right"><b>歌手偏好</b></td><td align="left">别问，问就是周杰伦</td>
   </tr>
 </table>
 
-```yaml
-name:     tyransol
-where:    Cloudflare 边缘网络
-doing:    Telegram Bot · Serverless 后端 · 无服务器文件与内容管线
-belief:   能用边缘函数解决的，就不要养一台服务器
-stack:    Workers / Pages Functions / D1 / Queues / Workers AI / Turnstile
-langs:    JavaScript · TypeScript · Astro · Svelte
-food:     白米饭，配什么都行
-```
+<p>
+  <sub>
+    幼儿园大班毕业 → 小学六年扛把子 → 初中三年光膀子 → 高中三年啃卷子 → 大学四年混日子 → 硕士三年光膀子（未开始即结束）
+  </sub>
+</p>
+
+</div>
+
+<h2>📚 在看什么</h2>
+
+<div align="center">
+
+<table>
+  <tr>
+    <th>轻小说</th><th>音乐</th><th>游戏</th><th>漫画</th>
+  </tr>
+  <tr>
+    <td>义妹生活 · 埃罗芒阿老师<br/>妹妹人生 · 才女的近侍<br/>邻家天使</td>
+    <td>周杰伦<br/>（从青花瓷听到稻香）</td>
+    <td>鸣潮<br/>菲比啾比</td>
+    <td>Fate · 咒术回战<br/>紫罗兰永恒花园<br/>鬼灭之刃 · 无职转生</td>
+  </tr>
+</table>
+
+</div>
 
 ## My favorite tools and technologies ⚙️
 
@@ -89,11 +109,11 @@ food:     白米饭，配什么都行
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=workers" width="48" height="48" alt="Cloudflare Workers" /><br>Workers</td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" /><br>Git</td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" /><br>GitHub</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=bash" width="48" height="48" alt="Bash" /><br>Shell</td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=githubactions" width="48" height="48" alt="GitHub Actions" /><br>Actions</td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=bash" width="48" height="48" alt="PowerShell / Shell" /><br>Shell</td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=md" width="48" height="48" alt="Markdown" /><br>Markdown</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VS Code" /><br>VS Code</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux" /><br>Linux</td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" /><br>Docker</td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VS Code" /><br>VS Code</td>
   </tr>
 </table>
 
@@ -122,7 +142,7 @@ food:     白米饭，配什么都行
 | 🔒 **TGUnbanBot-Plus** | 群组自助解封 + 反广告：多群管理、四层广告检测、黑名单导出、GKY 联查、314 条离线用例 | Workers + D1 + Queues |
 | **shirone-theme** | Material 3 Expressive 风格的表达型博客主题 | Astro 7 + Svelte 5 |
 | **CloudFlare-ImgBed** | 无服务器图床与文件存储 | Pages + R2 |
-| **epub2md** | EPUB 转 Markdown | Node.js |
+| **epub2md** | EPUB 转 Markdown（录轻小说用得上） | Node.js |
 | **check-flink** | 友链批量连通性检查 | 脚本 |
 
 <sub>🔒 标记的两个仓库是私有的，卡片接口读不到，所以只在表格里列。</sub>
@@ -182,18 +202,18 @@ food:     白米饭，配什么都行
 
 <sub>左边是提交最多的语言，右边是按小时（UTC+8）的提交分布 —— 明显偏夜里。</sub>
 
-## 📮 找到我
+## 📮 联系
 
 <div align="center">
 
 <a href="https://github.com/tyransol"><img src="https://img.shields.io/badge/GitHub-tyransol-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://github.com/tyransol?tab=repositories"><img src="https://img.shields.io/badge/Repos-ALL-6366f1?style=for-the-badge&logo=github&logoColor=white" /></a>
-<img src="https://img.shields.io/badge/%E4%B8%8A%E6%B8%B8-cmliu%2FCF--Workers--TGUnbanBot-6b7280?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/License-MIT-3da639?style=for-the-badge&logo=opensourceinitiative&logoColor=white" />
+<a href="https://t.me/zizwziz"><img src="https://img.shields.io/badge/Telegram-%40zizwziz-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a>
+<a href="https://blog.551920.xyz"><img src="https://img.shields.io/badge/Blog-blog.551920.xyz-6366f1?style=for-the-badge&logo=hexo&logoColor=white" /></a>
+<a href="https://bloga.551920.xyz"><img src="https://img.shields.io/badge/Sister%20Site-bloga.551920.xyz-a855f7?style=for-the-badge&logo=astro&logoColor=white" /></a>
 
 <br/><br/>
 
-<sub>边缘优先 · 少一层服务器，就少一处会挂的地方</sub>
+<sub>心里有光，就不会怕黑。· 本站正文遵循 CC BY-NC-SA 4.0 · 少一层服务器，就少一处会挂的地方</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,55:6366f1,100:0ea5e9&height=120&section=footer&animation=fadeIn" width="100%" />
 
