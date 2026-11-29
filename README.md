@@ -1,14 +1,15 @@
-﻿```text
-##############################################################################
-# ######## ##    ## ########     ###    ##    ##  ######   #######  ##         #
-#    ##     ##  ##  ##     ##   ## ##   ###   ## ##    ## ##     ## ##         #
-#    ##      ####   ##     ##  ##   ##  ####  ## ##       ##     ## ##         #
-#    ##       ##    ########  ##     ## ## ## ##  ######  ##     ## ##         #
-#    ##       ##    ##   ##   ######### ##  ####       ## ##     ## ##         #
-#    ##       ##    ##    ##  ##     ## ##   ### ##    ## ##     ## ##         #
-#    ##       ##    ##     ## ##     ## ##    ##  ######   #######  ########   #
-##############################################################################
-```
+﻿<div align="center">
+<pre>
+###################################################################################################
+# .___________.____    ____ .______          ___      .__   __.      _______.  ______    __         #
+# |           |\   \  /   / |   _  \        /   \     |  \ |  |     /       | /  __  \  |  |        #
+# `---|  |----` \   \/   /  |  |_)  |      /  ^  \    |   \|  |    |   (----`|  |  |  | |  |        #
+#     |  |       \_    _/   |      /      /  /_\  \   |  . `  |     \   \    |  |  |  | |  |        #
+#     |  |         |  |     |  |\  \----./  _____  \  |  |\   | .----)   |   |  `--'  | |  `----.   #
+#     |__|         |__|     | _| `._____/__/     \__\ |__| \__| |_______/     \______/  |_______|   #
+###################################################################################################
+</pre>
+</div>
 
 <div align="center">
 
@@ -19,9 +20,12 @@
 ## Skills
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cloudflare,workers,js,ts,nodejs,sqlite,git,github" alt="Cloudflare, Workers, JavaScript, TypeScript, Node.js, SQLite, Git, GitHub" /><br>
-  <img src="https://skillicons.dev/icons?i=githubactions,bash,docker,linux,md,vscode,astro,svelte" alt="Actions, Shell, Docker, Linux, Markdown, VS Code, Astro, Svelte" />
+  <img src="https://skillicons.dev/icons?i=cloudflare,workers,deno,bun,nodejs,js,ts,python" alt="Cloudflare, Workers, Deno, Bun, Node.js, JavaScript, TypeScript, Python" /><br>
+  <img src="https://skillicons.dev/icons?i=go,rust,sqlite,postgres,mysql,mongodb,redis,prisma" alt="Go, Rust, SQLite, PostgreSQL, MySQL, MongoDB, Redis, Prisma" /><br>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,nginx,git,github,githubactions,bash" alt="Docker, Kubernetes, Linux, Nginx, Git, GitHub, GitHub Actions, Shell" /><br>
+  <img src="https://skillicons.dev/icons?i=astro,svelte,vite,tailwind,vscode,vim,md" alt="Astro, Svelte, Vite, Tailwind CSS, VS Code, Vim, Markdown" />
 </p>
+
 <div align="center">
 
 <img width="100%" src="https://raw.githubusercontent.com/saadeghi/saadeghi/master/dino.gif" alt="dino" />
