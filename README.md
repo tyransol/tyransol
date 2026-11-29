@@ -18,12 +18,10 @@
 ## Skills
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cloudflare,workers,deno,bun,nodejs,js,ts,python" alt="Cloudflare, Workers, Deno, Bun, Node.js, JavaScript, TypeScript, Python" /><br>
-  <img src="https://skillicons.dev/icons?i=go,rust,sqlite,postgres,mysql,mongodb,redis,prisma" alt="Go, Rust, SQLite, PostgreSQL, MySQL, MongoDB, Redis, Prisma" /><br>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,nginx,git,github,githubactions,bash" alt="Docker, Kubernetes, Linux, Nginx, Git, GitHub, GitHub Actions, Shell" /><br>
-  <img src="https://skillicons.dev/icons?i=astro,svelte,vite,tailwind,vscode,vim,md" alt="Astro, Svelte, Vite, Tailwind CSS, VS Code, Vim, Markdown" />
+  <img src="https://skillicons.dev/icons?i=cloudflare,workers,deno,bun,nodejs,js,ts,python,go,rust" alt="Cloudflare, Workers, Deno, Bun, Node.js, JavaScript, TypeScript, Python, Go, Rust" /><br>
+  <img src="https://skillicons.dev/icons?i=sqlite,postgres,mysql,mongodb,redis,prisma,docker,kubernetes,linux,nginx" alt="SQLite, PostgreSQL, MySQL, MongoDB, Redis, Prisma, Docker, Kubernetes, Linux, Nginx" /><br>
+  <img src="https://skillicons.dev/icons?i=git,githubactions,bash,astro,svelte,vite,tailwind,vscode,vim,md" alt="Git, GitHub Actions, Shell, Astro, Svelte, Vite, Tailwind CSS, VS Code, Vim, Markdown" />
 </p>
-
 <div align="center">
 
 <img width="100%" src="https://raw.githubusercontent.com/saadeghi/saadeghi/master/dino.gif" alt="dino" />
